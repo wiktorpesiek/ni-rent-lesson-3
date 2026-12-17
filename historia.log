@@ -1,0 +1,151 @@
+*   commit b625ed06ce3be31d9108911f8ee06480b71b9564	refs/heads/main
+|\  Merge: 48efc48 c7804b5
+| | Author: wiktorpesiek <269162770+wiktorpesiek@users.noreply.github.com>
+| | Date:   Wed Nov 18 23:50:16 2026 +0100
+| | 
+| |     Merge pull request #3 from wiktorpesiek/display-wiktor
+| |     
+| |     Czytelniejsze wyświetlanie danych - tabele
+| |   
+| *   commit c7804b5f8d4e58cb1858be4f36db7b621d0e5222	refs/remotes/origin/display-wiktor
+| |\  Merge: fc30c21 48efc48
+| |/  Author: wiktorpesiek <269162770+wiktorpesiek@users.noreply.github.com>
+|/|   Date:   Wed Nov 18 23:49:45 2026 +0100
+| |   
+| |       Rozwiązano konflikt wyświetlania między display-wiktor a main
+| | 
+* | commit 48efc484cf79131736420380df164ee2b79362de	refs/heads/main
+| | Author: wiktorpesiek <269162770+wiktorpesiek@users.noreply.github.com>
+| | Date:   Wed Nov 18 23:48:54 2026 +0100
+| | 
+| |     Lider: czytelniejsze wyświetlanie danych - format kart
+| | 
+| * commit fc30c2197cde398d7e6ae83631064c21a2faa128	refs/remotes/origin/display-wiktor
+|/  Author: wiktorpesiek <269162770+wiktorpesiek@users.noreply.github.com>
+|   Date:   Wed Nov 18 23:48:20 2026 +0100
+|   
+|       Czytelniejsze wyświetlanie danych - tabele
+|   
+*   commit c817fbd2faf20559c7957b39fc15f37225b5160c	refs/heads/main
+|\  Merge: b33efeb d088398
+| | Author: wiktorpesiek <269162770+wiktorpesiek@users.noreply.github.com>
+| | Date:   Wed Nov 18 23:47:47 2026 +0100
+| | 
+| |     Merge pull request #1 from wiktorpesiek/apartment-settlement
+| |     
+| |     Dodano model rozliczenia mieszkania ApartmentSettlement
+| | 
+| * commit d0883987eb0ffba48e13a02f5971251aa7edc3c0	refs/remotes/origin/apartment-settlement
+| | Author: wiktorpesiek <269162770+wiktorpesiek@users.noreply.github.com>
+| | Date:   Wed Nov 18 23:47:24 2026 +0100
+| | 
+| |     Poprawka po review: apart -> apartment
+| | 
+| * commit cba3ae56c4dbad88233a458ef8ce8b8343419913	refs/remotes/origin/apartment-settlement
+| | Author: wiktorpesiek <269162770+wiktorpesiek@users.noreply.github.com>
+| | Date:   Wed Nov 18 23:46:36 2026 +0100
+| | 
+| |     Dodano model rozliczenia mieszkania ApartmentSettlement
+| |   
+* |   commit b33efebf1f51d06f29b184a4119e26079cdb841a	refs/heads/main
+|\ \  Merge: daa2e2d b7e0c2d
+| |/  Author: wiktorpesiek <269162770+wiktorpesiek@users.noreply.github.com>
+|/|   Date:   Wed Nov 18 23:47:39 2026 +0100
+| |   
+| |       Merge pull request #2 from wiktorpesiek/json-data
+| |       
+| |       Uproszczono dane wejściowe JSON
+| | 
+| * commit b7e0c2d1ffaa8f52b926b82e59eab53abe485e96	refs/remotes/origin/json-data
+|/  Author: wiktorpesiek <269162770+wiktorpesiek@users.noreply.github.com>
+|   Date:   Wed Nov 18 23:46:59 2026 +0100
+|   
+|       Uproszczono dane wejściowe JSON: 1 mieszkanie, 3 pokoje, 3 najemców, 2 rachunki, 3 przelewy
+| 
+* commit daa2e2d2e88f7c04701f758ae98bc5a212df8c20	refs/heads/main
+| Author: Łukasz Kułacz <lukasz.kulacz@rimedolabs.com>
+| Date:   Thu Mar 5 08:05:49 2026 +0100
+| 
+|     Dodano model rachunku
+|     
+|     Do main.py dodany został model rachunku oraz plik JSON zawierający przykładowy rachunek
+|   
+*   commit 7b17a25625686a7fd507a815791611ff40a2af49	refs/heads/main
+|\  Merge: 20b79be 8955a81
+| | Author: Łukasz Kułacz <lukasz.kulacz@rimedolabs.com>
+| | Date:   Thu Mar 5 07:58:48 2026 +0100
+| | 
+| |     Naprawiono konflikt między transfer-model a main
+| | 
+| * commit 8955a819c9fb1953ca16d4d95a41f717e994c43c	refs/heads/main
+| | Author: Łukasz Kułacz <lukasz.kulacz@rimedolabs.com>
+| | Date:   Tue Mar 3 11:22:03 2026 +0100
+| | 
+| |     Dodanie modelu przelewu
+| |     
+| |     Dodano model danych dla przelewu, plik z przelewami oraz dodano drugiego najemcę
+| | 
+* | commit 20b79be3c782aa12c376f1ca16c817952f5fad94	refs/heads/main
+|/  Author: Łukasz Kułacz <lukasz.kulacz@rimedolabs.com>
+|   Date:   Tue Mar 3 11:23:15 2026 +0100
+|   
+|       Dodano drugiego najemcę
+|       
+|       Dodano drugiego najemcę do pliku JSON z najemcami.
+|   
+*   commit fd0d90a9ef70940ff2872f697f22b1200254559b	refs/heads/main
+|\  Merge: fa58273 e8087ae
+| | Author: Łukasz Kułacz <81671634+lukasz-kulacz@users.noreply.github.com>
+| | Date:   Mon Mar 2 17:26:09 2026 +0100
+| | 
+| |     Merge pull request #1 from lukasz-kulacz/lesson-1
+| |     
+| |     Lesson 1
+| | 
+| * commit e8087aead3549a81514f72a01ebd91765f55b20c	refs/heads/main
+| | Author: Łukasz Kułacz <lukasz.kulacz@rimedolabs.com>
+| | Date:   Mon Mar 2 17:23:33 2026 +0100
+| | 
+| |     Proste wyświetlanie danych
+| |     
+| |     Dodano wyświetlanie mieszkań i najemców
+| | 
+| * commit d35d709ddc95ec6a179590ecee387765629c6de5	refs/heads/main
+| | Author: Łukasz Kułacz <lukasz.kulacz@rimedolabs.com>
+| | Date:   Mon Mar 2 17:22:47 2026 +0100
+| | 
+| |     Wczytanie najemców
+| |     
+| |     Dodano wczytywanie najemców oraz przykładowy plik JSON z najemcami
+| | 
+| * commit bdc46c0b6e15bfdc01feb3d317c207cbbcf5dd8c	refs/heads/main
+| | Author: Łukasz Kułacz <lukasz.kulacz@rimedolabs.com>
+| | Date:   Mon Mar 2 17:20:59 2026 +0100
+| | 
+| |     Naprawa danych dot. mieszkań
+| |     
+| |     Naprawiono plik JSON oraz definicję modelu danych dla mieszkania
+| | 
+| * commit 4d90371d698090c460c55fea773a663512fc6c47	refs/heads/main
+|/  Author: Łukasz Kułacz <lukasz.kulacz@rimedolabs.com>
+|   Date:   Mon Mar 2 17:19:56 2026 +0100
+|   
+|       Utworzenie środowiska pracy
+|       
+|       Przeniesienie JSON do folderu data i utworzenie wymagań
+| 
+* commit fa58273e4c1c1a81da741df1f5534ea13e35f891	refs/heads/main
+| Author: Łukasz Kułacz <lukasz.kulacz@rimedolabs.com>
+| Date:   Mon Mar 2 17:13:21 2026 +0100
+| 
+|     Punkt startowy lekcji pierwszej
+|     
+|     Dodano pliki startowe dostępne w lekcji pierwszej
+| 
+* commit 9336193c83cf42d26c84540b1ce6ff7705b3a6cf	refs/heads/main
+  Author: Łukasz Kułacz <lukasz.kulacz@rimedolabs.com>
+  Date:   Mon Mar 2 17:10:22 2026 +0100
+  
+      Utworzenie README.md
+      
+      Pierwsza wersja opisu projektu
